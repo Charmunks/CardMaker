@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="editor">
+            <h1>Card Builder</h1>
+            
+            <div class="field">
+                <label for="topbar">Topbar Text</label>
+                <textarea id="topbar" placeholder="Enter topbar text..."></textarea>
+            </div>
+            
+            <div class="field">
+                <label>Image</label>
+                <div id="dropzone" class="dropzone">
+                    <span>Drag & drop an image or click to select</span>
+                    <input type="file" id="imageFile" accept="image/*">
+                </div>
+                <input type="text" id="image" placeholder="Or enter image URL...">
+            </div>
+            
+            <div class="field">
+                <label for="imageHeight">Image Height (px)</label>
+                <input type="number" id="imageHeight" placeholder="Auto" min="50">
+            </div>
+            
+            <div class="field">
+                <label for="body">Body Text</label>
+                <textarea id="body" rows="6" placeholder="Enter body text..."></textarea>
+            </div>
+            
+            <button id="exportBtn">Export as SVG</button>
+        </div>
+        
+        <div class="preview-container">
+            <h2>Preview</h2>
+            <div class="card-wrapper">
+                <div id="card" class="card">
+                    <div id="cardTopbar" class="card-topbar"></div>
+                    <div id="cardImage" class="card-image"></div>
+                    <div id="cardBody" class="card-body"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
